@@ -1,12 +1,18 @@
 # LensCue
 
-LensCue is a native macOS teleprompter. Paste a script and press **Start** or **⌘ Return**. A floating reader puts the active line just below the camera on the built-in display. If that screen is unavailable, the reader uses the main display.
-
 <p align="center">
-  <img src="docs/screenshots/auto-scroll.png" width="454" alt="LensCue scrolling at 140 words per minute with the active line between two green markers">
+  <a name="follow-voice-in-action"></a>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/screenshots/follow-voice.png">
+    <img src="docs/screenshots/follow-voice.gif" width="538" alt="The reader scrolls as the speaker reads, holds on “When you’re ready,” during silence, then scrolls again when speech resumes.">
+  </picture>
   <br>
-  Read the bright line between the green markers. Press <kbd>Space</kbd> to pause or resume.
+  <strong>Follow voice</strong> holds your place when you pause and scrolls again when you speak.
+  <br>
+  <em>Demo using a sample transcript.</em>
 </p>
+
+LensCue is a native macOS teleprompter. Paste a script and press **Start** or **⌘ Return**. A floating reader puts the active line just below the camera on the built-in display. If that screen is unavailable, the reader uses the main display.
 
 ## Ask your coding agent to install LensCue
 
@@ -42,16 +48,11 @@ Paste your script, choose a reading mode and text size, then click **Start**. In
 - **Manual** waits for you to scroll or step through the script. Press Space to begin timed scrolling.
 - **Follow voice** advances when recognized words match the script. Pause speaking to hold your place and resume reading to continue. This mode needs microphone and speech recognition permission and on-device recognition support for the script language. Very short samples, names, numbers, or departures from the script can affect matching.
 
-### Follow voice in action
-
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/screenshots/follow-voice.png">
-    <img src="docs/screenshots/follow-voice.gif" width="538" alt="The reader scrolls as the speaker reads, holds on “When you’re ready,” during silence, then scrolls again when speech resumes.">
-  </picture>
+  <img src="docs/screenshots/auto-scroll.png" width="454" alt="LensCue scrolling at 140 words per minute with the active line between two green markers">
+  <br>
+  Read the bright line between the green markers. Press <kbd>Space</kbd> to pause or resume.
 </p>
-
-This demo uses a sample transcript. During the silent stretch, the text stays still and **Listening** stays on. In a live session, the microphone remains active so you can resume just by speaking.
 
 ### Reader controls
 
