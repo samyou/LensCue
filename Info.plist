@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>CFBundleName</key><string>LensCue</string>
+    <key>CFBundleDisplayName</key><string>LensCue</string>
+    <key>CFBundleExecutable</key><string>LensCue</string>
+    <key>CFBundleIdentifier</key><string>local.lenscue.teleprompter</string>
+    <key>CFBundleIconFile</key><string>LensCue.icns</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSMicrophoneUsageDescription</key><string>Follow voice listens as you read to advance your script. LensCue does not save recordings.</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>Follow voice matches on-device speech recognition to your script to keep your place.</string>
+</dict></plist>
