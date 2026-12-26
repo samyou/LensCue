@@ -2,6 +2,24 @@
 
 LensCue is a native macOS teleprompter. Paste a script and press **Start** or **⌘ Return**. A floating reader puts the active line just below the camera on the built-in display. If that screen is unavailable, the reader uses the main display.
 
+## Ask your coding agent to install LensCue
+
+```text
+Clone https://github.com/samyou/LensCue.git using authorized access only.
+Read “Build and test” in README.md and inspect the scripts. Confirm macOS
+14+, Swift, the macOS SDK, and Apple’s command line tools are available.
+
+Run ./test.sh && ./build.sh from the repo root. On success, copy
+build/LensCue.app into ~/Applications/ without overwriting anything.
+Explain that the app is ad hoc signed, without Developer ID or Apple
+notarization. Stop and report any security warning.
+
+Show me how to paste, start, and use the three modes and shortcuts.
+Cover the README’s privacy notes, especially screen sharing, on-device
+recognition, microphone and speech permissions, and how to stop listening.
+Leave Follow voice off unless I opt in.
+```
+
 ## Use the Mac package
 
 The arm64 package targets Apple silicon Macs running macOS 14 or later. Extract the ZIP and open **LensCue.app**. The local build uses an ad hoc signature. It has no Developer ID signature or Apple notarization. macOS may block copies downloaded from the internet.
