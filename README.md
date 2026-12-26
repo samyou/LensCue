@@ -14,6 +14,16 @@
 
 LensCue is a native macOS teleprompter. Paste a script and press **Start** or **⌘ Return**. A floating reader puts the active line just below the camera on the built-in display. If that screen is unavailable, the reader uses the main display.
 
+## Download
+
+**[Download LensCue 1.0 for Mac](https://github.com/samyou/LensCue/releases/download/v1.0/LensCue-1.0-macOS-arm64-notarized.zip)** (Apple silicon, macOS 14 or later)
+
+1. Open the ZIP to extract **LensCue.app**.
+2. Drag **LensCue.app** to your **Applications** folder.
+3. Open it. If macOS says the app was downloaded from the internet, click **Open**.
+
+The download is signed with a Developer ID and notarized by Apple. It does not run on Intel Macs. A SHA-256 checksum is on the [release page](https://github.com/samyou/LensCue/releases/tag/v1.0).
+
 ## Ask your coding agent to install LensCue
 
 ```text
@@ -23,8 +33,8 @@ Read “Build and test” in README.md and inspect the scripts. Confirm macOS
 
 Run ./test.sh && ./build.sh from the repo root. On success, copy
 build/LensCue.app into ~/Applications/ without overwriting anything.
-Explain that the app is ad hoc signed, without Developer ID or Apple
-notarization. Stop and report any security warning.
+Explain that this local build is ad hoc signed, unlike the notarized
+download on the releases page. Stop and report any security warning.
 
 Show me how to paste, start, and use the three modes and shortcuts.
 Cover the README’s privacy notes, especially screen sharing, on-device
@@ -32,9 +42,7 @@ recognition, microphone and speech permissions, and how to stop listening.
 Leave Follow voice off unless I opt in.
 ```
 
-## Use the Mac package
-
-The arm64 package targets Apple silicon Macs running macOS 14 or later. Extract the ZIP and open **LensCue.app**. The local build uses an ad hoc signature. It has no Developer ID signature or Apple notarization. macOS may block copies downloaded from the internet.
+## Use LensCue
 
 Paste your script, choose a reading mode and text size, then click **Start**. In **Auto scroll**, use **−** and **+** to adjust the speed and see the estimated reading time.
 
@@ -84,6 +92,8 @@ Use macOS with the Apple Swift compiler, macOS SDK and command line tools availa
 | `./build.sh` | Build and locally sign `build/LensCue.app` for the current architecture |
 | `./build.sh DIRECTORY` | Put the bundle in a chosen output directory without overwriting another app |
 | `./package.sh` | Build a fresh bundle, compress it, verify the extracted contents and signature, and write the ZIP and SHA-256 checksum to `dist/` |
+
+Apps built with these scripts use an ad hoc signature and are not notarized. macOS may block them if they are shared over the internet. Share the release download instead.
 
 To check a packaged ZIP, run `shasum -a 256 -c LensCue-1.0-macOS-arm64.zip.sha256` beside the matching ZIP and checksum, substituting the filename for your build.
 
