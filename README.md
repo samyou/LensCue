@@ -2,6 +2,12 @@
 
 LensCue is a native macOS teleprompter. Paste a script and press **Start** or **⌘ Return**. A floating reader puts the active line just below the camera on the built-in display. If that screen is unavailable, the reader uses the main display.
 
+<p align="center">
+  <img src="docs/screenshots/auto-scroll.png" width="454" alt="LensCue scrolling at 140 words per minute with the active line between two green markers">
+  <br>
+  Read the bright line between the green markers. Press <kbd>Space</kbd> to pause or resume.
+</p>
+
 ## Ask your coding agent to install LensCue
 
 ```text
@@ -24,11 +30,25 @@ Leave Follow voice off unless I opt in.
 
 The arm64 package targets Apple silicon Macs running macOS 14 or later. Extract the ZIP and open **LensCue.app**. The local build uses an ad hoc signature. It has no Developer ID signature or Apple notarization. macOS may block copies downloaded from the internet.
 
-Choose a reading mode before starting.
+Paste your script, choose a reading mode and text size, then click **Start**. In **Auto scroll**, use **−** and **+** to adjust the speed and see the estimated reading time.
+
+<p align="center">
+  <img src="docs/screenshots/script-editor.png" width="678" alt="Script editor with a 50-word sample, a 22-second estimate, Auto scroll at 140 wpm, 26 pt text, and the Start button">
+</p>
+
+### Reading modes
 
 - **Auto scroll** starts at 140 words per minute with a short lead-in. LensCue remembers speed and font size.
 - **Manual** waits for you to scroll or step through the script. Press Space to begin timed scrolling.
 - **Follow voice** advances when recognized words match the script. Pause speaking to hold your place and resume reading to continue. This mode needs microphone and speech recognition permission and on-device recognition support for the script language. Very short samples, names, numbers, or departures from the script can affect matching.
+
+<p align="center">
+  <img src="docs/screenshots/follow-voice.png" width="454" alt="Follow voice showing the active line “Pause for a moment.” and a green Listening indicator in place of speed controls">
+  <br>
+  In <strong>Follow voice</strong>, <strong>Listening</strong> means the microphone is active, even while you pause.
+</p>
+
+### Reader controls
 
 | Control | Action |
 | --- | --- |
